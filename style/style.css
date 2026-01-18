@@ -1,0 +1,413 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    background:
+        radial-gradient(circle at top center, rgba(255, 255, 255, 0.05), transparent 40%),
+        linear-gradient(135deg,
+            #020617 0%,
+            #041e33 30%,
+            #0a3d2e 60%,
+            #020b1a 100%);
+    padding: 20px;
+}
+
+section {
+    height: 90vh;
+    background: #020b1a;
+    border: 0.5px solid gray;
+    border-radius: 10px;
+    margin-top: 20px;
+    position: relative;
+}
+
+.header {
+    height: 40px;
+    border: 1px solid gray;
+    display: flex;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border-top-style: none;
+    border-left-style: none;
+    border-right-style: none;
+}
+
+.left {
+    height: 100%;
+    border-right: 1px solid gray;
+    color: azure;
+}
+
+.right {
+    height: 100%;
+    border-left: 1px solid gray;
+    color: azure;
+    display: flex;
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 10px 20px;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+    color: orange;
+}
+
+img {
+    width: 35px;
+    height: 35px;
+
+}
+
+.bt {
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    right: 30%;
+    top: 0;
+    height: 100%;
+}
+
+.between1,
+.between2,
+.between3 {
+    color: aliceblue;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+    height: 100%;
+    padding: 10px 20px;
+    position: relative;
+}
+
+.between2 {
+    border-left: 1px solid gray;
+    border-right: 1px solid gray;
+}
+
+.right a {
+    text-decoration: none;
+    color: orange;
+}
+
+.between1 a,
+.between2 a,
+.between3 a {
+    text-decoration: none;
+    color: aliceblue;
+    height: 100%;
+}
+
+.between1::after,
+.between2::after,
+.between3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: orange;
+    transition: width 0.3s ease;
+}
+
+.between1.active::after,
+.between2.active::after,
+.between3.active::after {
+    width: 100%;
+}
+
+.containt {
+    display: flex;
+    position: relative;
+    top: 35px;
+    margin: 0 auto;
+}
+
+.content-wrap {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.left-containt {
+    color: aliceblue;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    line-height: 1.5;
+}
+
+.right-containt {
+    border: 1px solid gray;
+    background-color: #2b2b2b;
+    display: flex;
+    color: #fff;
+}
+
+h1 {
+    font-weight: bolder;
+    color: #fff;
+    animation: light 0.7s infinite;
+}
+
+@keyframes light {
+    0% {
+        border-right: 0;
+    }
+
+    100% {
+        border-right: 3px solid #fff;
+    }
+}
+
+.contact {
+    margin-top: 30px;
+    color: lightgray;
+}
+
+.span1 {
+    color: blue;
+}
+
+.span2 {
+    color: limegreen;
+}
+
+p a {
+    color: rgb(251, 108, 6);
+}
+
+.hi {
+    color: rgb(251, 108, 6);
+}
+
+
+.left-containt,
+.right-containt {
+    flex: 1;
+    box-sizing: border-box;
+}
+
+.right-containt img {
+    width: 100%;
+    height: auto;
+}
+
+
+.appear {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.appear.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.right-containt {
+    opacity: 0;
+    transform: translateZ(0) scale(0.85);
+    transform-origin: center center;
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.right-containt.show {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.footer {
+    width: 100%;
+    height: 40px;
+    border: 1px solid gray;
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-bottom-style: none;
+    border-left-style: none;
+    border-right-style: none;
+}
+
+.find1 {
+    color: gray;
+    height: 100%;
+    border-right: 1px solid gray;
+    padding: 10px 40px 10px 20px;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.find2,
+.find3 {
+    color: gray;
+    height: 100%;
+    border-right: 1px solid gray;
+    padding: 10px;
+}
+
+.find2 a {
+    color: gray;
+}
+
+.find3 a {
+    color: gray;
+}
+
+.about-cont {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+}
+
+.a,
+.h {
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.a {
+    color: orange;
+    font-size: 36px;
+    font-weight: bolder;
+}
+
+.h {
+    color: gainsboro;
+    margin: 20px 10px;
+    line-height: 1.8;
+}
+
+.text-reveal {
+    display: inline-block;
+    overflow: hidden;
+}
+
+.text-reveal span {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(40px);
+    animation: letterUp 0.5s ease forwards;
+}
+
+@keyframes letterUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.na {
+    font-weight: bolder;
+    color: #fff;
+}
+
+.ful,
+.ui {
+    color: orange;
+}
+
+.project-cont {
+    margin: 90px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.pbtn {
+    padding: 10px 20px;
+    color: gray;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 28px;
+
+}
+
+.pbtn i {
+    color: aqua;
+    margin-right: 20px;
+}
+
+.btn1,
+.btn2,
+.btn3,
+.btn4,
+.btn5,
+.btn6 {
+    all: unset;
+    padding: 10px 20px;
+    background-color: rgb(245, 203, 140);
+    border-radius: 25px;
+    margin: 10px 5px;
+}
+
+.ptab a {
+    text-decoration: none;
+    font-family: "Courier Prime", monospace;
+    font-size: 12px;
+    font-style: normal;
+    color: gray;
+}
+
+
+.ptab button {
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    background-color: #f5f5f5;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* hover */
+.ptab button:hover {
+    background-color: orange;
+    color: #f1cd88;
+    border-color: orange;
+}
+
+/* active (کلیک‌شده) */
+.ptab button.active {
+    background-color: orange;
+    color: #fff;
+    border-color: orange;
+}
+
+
+.swal-circle-img {
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid orange;
+}
+
+.swal-dark-popup {
+    background-color: #1e1e1e !important;
+    /* dark background */
+    color: white !important;
+    /* text color */
+}
